@@ -1,0 +1,66 @@
+.body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+}
+
+.header-container {
+    background-color: #333;
+    color: white;
+    padding: 20px;
+}
+
+.topnav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.topnav a {
+    color: white;
+    text-decoration: none;
+    padding: 14px 20px;
+}
+
+.topnav a:hover {
+    background-color: #575757;
+}
+
+.header-content {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.header-content h1 {
+    font-size: 75px;
+    margin: 0;
+}
+
+.ticker-wrap {
+  width: 100%; /* Or a specific width */
+  overflow: hidden; /* Hide content outside the wrap */
+  background-color: #f0f0f0; /* Example background */
+  padding: 10px 0; /* Example padding */
+  white-space: nowrap; /* Prevent content from wrapping */
+}
+
+.ticker-content {
+  display: inline-block; /* Allow content to flow horizontally */
+  animation: scroll-left 20s linear infinite; /* Apply the animation */
+}
+
+.ticker-content span {
+  display: inline-block; /* Ensure spans are on one line */
+  padding-right: 30px; /* Space between ticker items */
+}
+
+/* Define the animation */
+@keyframes scroll-left {
+  0% {
+    transform: translateX(100%); /* Start off-screen to the right */
+  }
+  100% {
+    transform: translateX(-100%); /* End off-screen to the left */
+  }
+}
